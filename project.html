@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!--Nav-->
+    <header>
+        <nav class="bg-black/50 p-4 flex justify-between w-full mx-auto fixed backdrop-blur-lg">
+            <h2 class="text-1xl text-white font-semibold">Raihan</h2>
+            <ul class="flex space-x-4 rounded-lg justify-center w-full font-semibold">
+            <li class="text-white"><a href="#Home">Home</a></li>
+            <li class="text-white"><a href="#About">About</a></li>
+            <li class="text-white"><a href="#Contact">Contact</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <!--Home-->
+       <section id="Home" class="bg-[url('image/car.jpg')] text-white p-8 min-h-screen bg-cover bg-center justify-center flex flex-col">
+        <h1 class="text-4xl font-bold text-center ">Hai Semuanya Perkenalkan <br> Aku <span class="text-purple-800">Raihan Alfiansyah</span></h1>
+        <button class="mt-9">
+            <a href="#About" class="bg-purple-600 text-white px-6 py-2 rounded hover:scale-105 transition-transform duration-300 mt-20">Lanjutkan</a>
+        </button>
+         </section>
+
+    <!--About-->
+    <section id="About" class="bg-gradient-to-r from-black via-black to-purple-800 min-h-screen bg-cover bg-center flex flex-col">
+        <h1 class="text-4xl font-bold text-white text-center mt-20">About Me</h1>
+        <p class="text-1xl text-center text-white mx-auto mt-9 justify-center "> Aku Adalah seorang programing aku mempunyai banyak bakat salah satunya ya programing <br> ini aku juga mempunya bakat di bidang editing fotografer videografer public speaker dan lain lain,<br> aku lahir di kota kecil yaitu kota seribu bambu, yaa betul seribu bambu, kota seribu bambu adalah kota pringsewu</p>
+        <div class="grid grid-cols-5 md:grid-cols-4 bg-grey-600 px-6 gap-6 text-white">
+            <div class="bg-purple-800 p-5 rounded shadow mt-9 ">
+                <h3 class="text-xl font-semibold mb-2">Video Grafer</h3>
+                <p>Layanan pertama kami menawarkan solusi terbaik untuk kebutuhan Anda dengan kualitas terjamin.</p>
+                 <button class="mt-5 px-6 flex bg-purple-500 text-white rounded-md hover:scale-105 transition-transform duration-300"><a href="#Read More"></a>Read More</button>
+            </div>
+             <div class="bg-purple-800 p-5 rounded shadow mt-9 ">
+                <h3 class="text-xl font-semibold mb-2">Programing</h3>
+                <p>Layanan pertama kami menawarkan solusi terbaik untuk kebutuhan Anda dengan kualitas terjamin.</p>
+                <button class="mt-5 px-6 flex bg-purple-500 text-white rounded-md hover:scale-105 transition-transform duration-300"><a href="#Read More"></a>Read More</button>
+            </div>
+                 <div class="bg-purple-800 p-5 rounded shadow mt-9 ">
+                <h3 class="text-xl font-semibold mb-2">Karya Fotografer</h3>
+                <p>Layanan pertama kami menawarkan solusi terbaik untuk kebutuhan Anda dengan kualitas terjamin.</p>
+                <button class="mt-5 px-6 flex bg-purple-500 text-white rounded-md hover:scale-105 transition-transform duration-300"> <a href="#Read More">Read More</a></button>
+            </div>
+             <div class="bg-purple-800 p-5 rounded shadow mt-9 text-white ">
+                <h3 class="text-xl font-semibold mb-2">Karya Editing</h3>
+                <p> pertama kami menawarkan solusi terbaik untuk kebutuhan Anda dengan kualitas terjamin.</p>
+                <button class="mt-11 px-6 flex bg-purple-500 text-white rounded-md hover:scale-105 transition-transform duration-300"> <a href="#Read More"></a>Read More</button>
+            </div>
+        </div>
+    </section>
+
+    <!--Contact-->
+   <section id="Contact" class="bg-gradient-to-r from-black via-black to-purple-800 py-10">
+    <h2 class="text-center text-4xl text-white font-bold">Contact</h2>
+    <p class="text-center mt-5 text-white ">Jika ada pesan yang ingin anda sampaikan tentang saya Contact di bawah</p>
+  <div class="max-w-md mt-5 mx-auto bg-white rounded-2xl shadow-lg p-6">
+    <h2 class="text-2xl font-bold mb-4 text-gray-800 text-center">Contact Us</h2>
+    <form class="space-y-4">
+      <!-- Name -->
+      <div>
+        <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Your Name"
+          class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring focus:ring-indigo-300 focus:ring-opacity-50"
+        />
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring focus:ring-indigo-300 focus:ring-opacity-50"
+        />
+      </div>
+
+      <!-- Message -->
+      <div>
+        <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          placeholder="Your message..."
+          class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring focus:ring-indigo-300 focus:ring-opacity-50"
+        ></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button
+        type="submit"
+        class="w-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-semibold py-2 px-4 rounded-lg shadow-md hover:from-indigo-400 hover:to-purple-500 transition-colors"
+      >
+        Send Message
+      </button>
+    </form>
+  </div>
+</section>
+   
+    <!--Footer-->
+    <footer class="bg-black p-10 text-white">
+        <p class="text-center">@Copyright.Raihan Alfiansyah <a href="#Hubungi" class="text-blue-200 underline">Hubungi</a>`</p>
+    </footer>
+        
+</body>
+</html>
